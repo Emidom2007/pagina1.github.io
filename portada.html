@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenidos</title> 
+    <link rel="stylesheet" href="portada.css"> 
+</head> 
+
+<body> 
+    <div class="contenedor">
+    <h1>Bienvenidos a Nuestro Espacio de Eventos</h1>
+    <p>Casamientos • Cumpleaños • Aniversarios • Fiestas Privadas</p>
+    
+    <button id="entrarBtn" class="boton">Entrar al Sitio</button>
+</div>
+
+<script>
+document.getElementById("entrarBtn").addEventListener("click", () => {
+    // Redirige a la página principal con un parámetro
+    window.location.href = "index.html?musica=on";
+});
+</script>
+    </body> 
+</html>

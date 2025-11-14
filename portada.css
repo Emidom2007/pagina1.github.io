@@ -1,0 +1,41 @@
+css*
+{ margin: 0; 
+    padding: 0; 
+    box-sizing: 
+    border-box; 
+ }
+body 
+{ font-family: Arial; 
+    background: linear-gradient( rgba(0,0,0,0.5), rgba(0,0,0,0.5) ), url("portada.jpg"); 
+    background-size: cover; 
+    background-position: center; 
+    height: 100vh; display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+ .contenedor 
+ { text-align: center; 
+    color: white; 
+} 
+.contenedor h1 
+{ font-size: 40px; 
+    margin-bottom: 10px; 
+} 
+.contenedor p 
+{ font-size: 20px; margin-bottom: 25px; } 
+.boton 
+{
+ text-decoration: none; 
+ background: white; 
+ color: black; 
+ padding: 15px 30px; 
+ border-radius: 5px; 
+ font-size: 18px; 
+ transition: .3s; 
+ font-weight: bold; 
+} 
+.boton:hover 
+{ 
+    background: #ffc107; 
+    color: black; 
+}

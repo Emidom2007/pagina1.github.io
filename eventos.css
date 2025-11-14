@@ -1,0 +1,76 @@
+.info-salon {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.info-salon ul {
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.tabla-precios {
+  padding: 30px;
+  text-align: center;
+  font-family: Arial;
+}
+
+.tabla-precios h2 {
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+table {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th {
+  background-color: #24b4ce;
+  color: black;
+  padding: 12px;
+  font-size: 18px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 10px;
+  }
+
+  td {
+    text-align: left;
+    padding: 10px 5px;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: block;
+    color: #555;
+  }
+}

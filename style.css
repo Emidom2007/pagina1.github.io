@@ -1,0 +1,159 @@
+/* archivo: style.css */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #6baedb; /* ejemplo: color pastel */
+}
+
+/* Encabezado */
+header {
+    background: #333;
+    color: #2d88d3;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: #a32d2d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    background: url("https://via.placeholder.com/1200x400") no-repeat center/cover;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #ff4081;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Servicios */
+#servicios {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.servicios-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.servicio {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+/* Galería */
+#galeria {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.galeria-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.galeria-container img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Contacto */
+#contacto {
+    padding: 50px 20px;
+    text-align: center;
+    background: #30a0eb;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    background: #ff4081;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+    background: #e73370;
+}
+
+
+/* Footer */
+footer {
+    background: #333;
+    color: rgb(62, 159, 189);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.mapas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.mapa-box {
+    background: #5269d3;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.mapa-box h4 {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+

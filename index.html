@@ -1,0 +1,134 @@
+<!-- archivo: index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salón de Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+
+<body>
+    <audio id="musicaFondo" autoplay loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // Lee los parámetros de la URL (por ejemplo: ?musica=on)
+  const urlParams = new URLSearchParams(window.location.search);
+  const musicaOn = urlParams.get('musica');
+
+  if (musicaOn === 'on') {
+    const musica = document.getElementById("musicaFondo");
+    musica.play().catch(() => {
+      console.log("El navegador bloqueó la reproducción automática.");
+    });
+  }
+</script>
+    <!-- Encabezado -->
+    <header>
+        <h1>✨ Salón de Eventos "Estrella" ✨</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección inicio -->
+    <section id="inicio" class="hero">
+        <h2>El lugar perfecto para tu evento especial</h2>
+        <p>Casamientos, cumpleaños, aniversarios y más.</p>
+        <a href="#contacto" class="btn">Reserva tu fecha</a>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicios-container">
+            <div class="servicio">
+                <h3>🎉 Cumpleaños</h3>
+                <p>Organizamos tu fiesta de cumpleaños con todo lo necesario para que sea inolvidable.</p>
+            </div>
+            <div class="servicio">
+                <h3>💍 Casamientos</h3>
+                <p>Un espacio elegante y romántico para el día más importante de tu vida.</p>
+            </div>
+            <div class="servicio">
+                <h3>🥂 Eventos Corporativos</h3>
+                <p>Reuniones, conferencias y celebraciones empresariales con estilo.</p>
+            </div>
+        </div>
+
+    </section>
+    
+
+
+    <!-- Galería -->
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="galeria-container">
+    <a href="casados.jpg">
+        <img src="casados.jpg" alt="Casamiento" style="width: 350px; height: 250px;" > 
+    </a>
+             
+    <a href="cumpleaños.jpg">
+        <img src="cumpleaños.jpg" alt="Cumpleaño"  style="width: 350px; height: 250px;">
+    </a>
+
+    <a href="reunion.jpg">
+        <img src="reunion.jpg" alt="Reunion Laborale"  style="width: 350px; height: 250px;">
+    </a>
+        </div>
+    
+        <h3>Nuestras Ubicaciones</h3>
+
+        <div class="mapas-grid">
+        
+            <!-- Ubicación 1 -->
+            <div class="mapa-box">
+                <h4>Salón Janos, Jose c. Paz</h4>
+                <a href="evento1.html">
+                    <img src="salon1.jpg" alt="Salón de eventos 1" style="width: 350px; height: 250px;" > 
+                </a>
+            </div>
+        
+            <!-- Ubicación 2 -->
+            <div class="mapa-box">
+                <h4>Salón Darwin, Tortugas</h4>
+                <a href="evento2.html">
+                    <img src="salon2.jpg" alt="Salón de eventos 2"  style="width: 350px; height: 250px;">
+                </a>
+            </div>
+        
+            <!-- Ubicación 3 -->
+            <div class="mapa-box">
+                <h4>Salón Ms Recepciones, Grand Bourg</h4>
+                <a href="evento3.html">
+                    <img src="salon3.jpg" alt="Salón de eventos 3"  style="width: 350px; height: 250px;">
+                </a>    
+                
+            </div>
+        
+        </div>
+        
+<!-- Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Tu mensaje (debe incluir tu presupuesto, el lugar y la cantidad de personas)" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Salón de Eventos "Estrella" - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

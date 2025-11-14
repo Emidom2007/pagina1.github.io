@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salón Centro - Información</title>
+    <link rel="stylesheet" href="eventos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musicaFondo" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+  Tu navegador no soporta el audio.
+</audio>
+<script>
+  // Lee los parámetros de la URL (por ejemplo: ?musica=on)
+  const urlParams = new URLSearchParams(window.location.search);
+  const musicaOn = urlParams.get('musica');
+
+  if (musicaOn === 'on') {
+    const musica = document.getElementById("musicaFondo");
+    musica.play().catch(() => {
+      console.log("El navegador bloqueó la reproducción automática.");
+    });
+  }
+</script>
+
+<header>
+    <h1>✨ Salón Darwin ✨</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Volver al inicio</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" style="background:url('https://via.placeholder.com/1200x400') no-repeat center/cover;">
+    <h2>Tu lugar ideal para eventos inolvidables</h2>
+</section>
+
+<section class="info-salon">
+    <h2>Sobre el Salón Centro</h2>
+    <p>
+        Este salón cuenta con capacidad para 200 personas, decoración elegante, sonido profesional,
+        iluminación LED, pista de baile y cocina equipada para catering.
+    </p>
+
+    <h3>Características principales</h3>
+    <ul>
+        <li>Capacidad para 200 invitados</li>
+        <li>Luces LED y sonido profesional</li>
+        <li>Estacionamiento privado</li>
+        <li>Área de recepción</li>
+        <li>Catering completo opcional</li>
+    </ul>
+    <section class="tabla-precios">
+  <h2>Nuestros Planes</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Cantidad de Personas</th>
+        <th>Tipo de Evento</th>
+        <th>Precio</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Hasta 50</td>
+        <td>Cumpleaños / Reuniones</td>
+        <td>$80.000</td>
+      </tr>
+      <tr>
+        <td>50 - 100</td>
+        <td>Casamientos / Fiestas Privadas</td>
+        <td>$150.000</td>
+      </tr>
+      <tr>
+        <td>100 - 200</td>
+        <td>Eventos Empresariales</td>
+        <td>$250.000</td>
+      </tr>
+      <tr>
+        <td>Más de 200</td>
+        <td>Gran Evento</td>
+        <td>$350.000</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+    <h3>Ubicación</h3>
+    <div class="mapa-container">
+        <!-- Reemplazá el mapa con el real luego -->
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.2413238749884!2d-70.65045032481283!3d-33.437830473398316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5a4feffcdab%3A0x7774e2f0e93ce2ae!2sPlaza%20de%20Armas!5e0!3m2!1ses!2sar!4v1700000000001!5m2!1ses!2sar"
+            width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+    </div>
+</section>
+
+
+<footer>
+    <p>&copy; 2025 Salón de Eventos "Estrella" - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
